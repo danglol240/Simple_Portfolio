@@ -236,6 +236,10 @@
     .gallery { columns: 1; }
   }
 
+  .gallery.cols { columns: auto; display: flex; gap: 16px; align-items: flex-start; }
+  .gallery-col { flex: 1 1 0; min-width: 0; }
+  @media (max-width: 900px) { .gallery.cols { gap: 12px; } }
+
   /* ---------- MANIFESTO ---------- */
   #manifesto {
     border-top: 1px solid var(--rule); text-align: center; padding: 140px 36px;
@@ -363,13 +367,13 @@
     <h2>Selected <em>frames.</em></h2>
     <p>A small archive from some corners in Viet Nam, 2024–2026. Hover for the story behind each frame.</p>
   </div>
-  <div class="section-label">Portfolio · Nine frames</div>
+  <div class="section-label">Portfolio · Twenty-five frames</div>
 
   <div class="gallery">
 
     <div class="frame reveal">
       <span class="index">01</span>
-      <img src="images/39200417458263523442.jpg" alt="An Unifinished Temple" />
+      <img src="images/39200417458263523442.jpg" alt="An Unifinished Temple" width="1920" height="2560" />
       <div class="meta">
         <div class="t">An Unifinished Temple</div>
         <div class="s">Hà Nội · 35mm · 2024</div>
@@ -378,7 +382,7 @@
 
     <div class="frame reveal">
       <span class="index">02</span>
-      <img src="images/64817928-83c6-48f6-8492-578c0d521b40.jpg" alt="Overwhelmed" />
+      <img src="images/64817928-83c6-48f6-8492-578c0d521b40.jpg" alt="Overwhelmed" width="2560" height="1920" />
       <div class="meta">
         <div class="t">Overwhelmed</div>
         <div class="s">Souvenir Store · 50mm · 2025</div>
@@ -387,7 +391,7 @@
 
     <div class="frame reveal">
       <span class="index">03</span>
-      <img src="images/2aoboqypuojrn5wrxssrzuila7qo3z8yhblhxpmo3.jpg" alt="Pagoda" />
+      <img src="images/2aoboqypuojrn5wrxssrzuila7qo3z8yhblhxpmo3.jpg" alt="Pagoda" width="1920" height="2560" />
       <div class="meta">
         <div class="t">Pagoda</div>
         <div class="s">Châu Đốc, An Giang · 35mm · 2024</div>
@@ -396,7 +400,7 @@
 
     <div class="frame reveal">
       <span class="index">04</span>
-      <img src="images/2aoboqypv1o78ktncyrv2bwccw71gin8eqznjm4m6.jpg" alt="Small Shoulders" />
+      <img src="images/2aoboqypv1o78ktncyrv2bwccw71gin8eqznjm4m6.jpg" alt="Small Shoulders" width="1706" height="2560" />
       <div class="meta">
         <div class="t">Small Shoulders</div>
         <div class="s">Hà Giang, Viet Nam · 35mm · 2026</div>
@@ -405,7 +409,7 @@
 
     <div class="frame reveal">
       <span class="index">05</span>
-      <img src="images/2aoboqypuxpgn51dkaj2qezsmn0thpfkfjpehx444.jpg" alt="Aged Rain" />
+      <img src="images/2aoboqypuxpgn51dkaj2qezsmn0thpfkfjpehx444.jpg" alt="Aged Rain" width="1920" height="2560" />
       <div class="meta">
         <div class="t">Aged Rain</div>
         <div class="s">Hà Nội · 50mm · 2025</div>
@@ -414,7 +418,7 @@
 
     <div class="frame reveal">
       <span class="index">06</span>
-      <img src="images/0da6a0a8-829a-4f42-9b72-4a62560d1f0f.jpg" alt="Where is it head to?" />
+      <img src="images/0da6a0a8-829a-4f42-9b72-4a62560d1f0f.jpg" alt="Where is it head to?" width="1706" height="2560" />
       <div class="meta">
         <div class="t">Where is it head to?</div>
         <div class="s">Hạ Long Bay · 35mm · 2024</div>
@@ -423,7 +427,7 @@
 
     <div class="frame reveal">
       <span class="index">07</span>
-      <img src="images/2aoboqypuzfd57q53axofuujzwaiqtuhwcxl1njm5.jpg" alt="A Visitor" />
+      <img src="images/2aoboqypuzfd57q53axofuujzwaiqtuhwcxl1njm5.jpg" alt="A Visitor" width="2064" height="2560" />
       <div class="meta">
         <div class="t">A Visitor</div>
         <div class="s">Hà Nội · 50mm · 2025</div>
@@ -432,7 +436,7 @@
 
     <div class="frame reveal">
       <span class="index">08</span>
-      <img src="images/2aoboqypv8vcvcl4guv6vr1fz5bnhrrtqwabcqxm7.jpg" alt="Looking Up" />
+      <img src="images/2aoboqypv8vcvcl4guv6vr1fz5bnhrrtqwabcqxm7.jpg" alt="Looking Up" width="1620" height="2153" />
       <div class="meta">
         <div class="t">Looking Up</div>
         <div class="s">Hà Nội · 35mm · 2025</div>
@@ -441,10 +445,155 @@
 
     <div class="frame reveal">
       <span class="index">09</span>
-      <img src="images/a009f4d4-fd1f-437c-9158-c7aa25df8566.jpg" alt="Lonely Street in the Dark" />
+      <img src="images/a009f4d4-fd1f-437c-9158-c7aa25df8566.jpg" alt="Lonely Street in the Dark" width="1284" height="1599" />
       <div class="meta">
         <div class="t">Lonely Street in the Dark</div>
         <div class="s">Ha Noi · 2024</div>
+      </div>
+    </div>
+
+
+    <div class="frame reveal">
+      <span class="index">10</span>
+      <img src="images/gorge-boat.jpg" alt="Between Two Walls" width="1399" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">Between Two Walls</div>
+        <div class="s">Hà Giang · 2026</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">11</span>
+      <img src="images/mountain-bends.jpg" alt="The Long Way Up" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">The Long Way Up</div>
+        <div class="s">Hà Giang</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">12</span>
+      <img src="images/street-vendor.jpg" alt="Shade Seller" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Shade Seller</div>
+        <div class="s">Hà Nội</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">13</span>
+      <img src="images/tiled-roofs.jpg" alt="Old Roofs" width="1399" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">Old Roofs</div>
+        <div class="s">Hà Giang · 2026</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">14</span>
+      <img src="images/valley-clouds.jpg" alt="Low Clouds" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Low Clouds</div>
+        <div class="s">Hà Giang</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">15</span>
+      <img src="images/driver-break.jpg" alt="Between Two Rides" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Between Two Rides</div>
+        <div class="s">Hà Nội</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">16</span>
+      <img src="images/green-peak.jpg" alt="The Quiet Peak" width="1399" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">The Quiet Peak</div>
+        <div class="s">Việt Nam</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">17</span>
+      <img src="images/bay-traffic.jpg" alt="Bay Traffic" width="1399" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">Bay Traffic</div>
+        <div class="s">Hạ Long Bay</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">18</span>
+      <img src="images/green-harbour.jpg" alt="Green Harbour" width="1399" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">Green Harbour</div>
+        <div class="s">Hạ Long Bay</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">19</span>
+      <img src="images/red-stairs.jpg" alt="Red Stairs" width="1399" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">Red Stairs</div>
+        <div class="s">Hồ Chí Minh City · 2024</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">20</span>
+      <img src="images/carved-window.jpg" alt="Through the Carved Window" width="1400" height="2025" loading="lazy" />
+      <div class="meta">
+        <div class="t">Through the Carved Window</div>
+        <div class="s">Việt Nam</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">21</span>
+      <img src="images/courtyard-sky.jpg" alt="Courtyard Sky" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Courtyard Sky</div>
+        <div class="s">Việt Nam</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">22</span>
+      <img src="images/watching-over.jpg" alt="Watching Over" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Watching Over</div>
+        <div class="s">Tây Ninh</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">23</span>
+      <img src="images/temple-gate.jpg" alt="Toward the Gate" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Toward the Gate</div>
+        <div class="s">Châu Đốc, An Giang</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">24</span>
+      <img src="images/below-flag-tower.jpg" alt="Below the Flag Tower" width="1400" height="2100" loading="lazy" />
+      <div class="meta">
+        <div class="t">Below the Flag Tower</div>
+        <div class="s">Lũng Cú, Hà Giang</div>
+      </div>
+    </div>
+
+    <div class="frame reveal">
+      <span class="index">25</span>
+      <img src="images/waiting-rain.jpg" alt="Waiting Out the Rain" width="1400" height="1867" loading="lazy" />
+      <div class="meta">
+        <div class="t">Waiting Out the Rain</div>
+        <div class="s">Hà Nội</div>
       </div>
     </div>
 
@@ -530,6 +679,34 @@
     document.getElementById('formSuccess').classList.add('show');
     window.location.href = mailto;
   }
+
+  // Gallery: 9 ảnh đầu giữ nguyên vị trí, ảnh sau xếp tiếp vào cột đang ngắn nhất
+  (function() {
+    var gallery = document.querySelector('.gallery');
+    var frames = Array.prototype.slice.call(gallery.querySelectorAll('.frame'));
+    var FIRST = 9, current = 0;
+    function layout() {
+      var n = window.innerWidth <= 500 ? 1 : window.innerWidth <= 900 ? 2 : 3;
+      if (n === current) return;
+      current = n;
+      var cols = [], heights = [];
+      for (var i = 0; i < n; i++) {
+        var col = document.createElement('div');
+        col.className = 'gallery-col';
+        cols.push(col); heights.push(0);
+      }
+      frames.forEach(function(frame, i) {
+        var img = frame.querySelector('img');
+        var c = i < FIRST ? Math.floor(i / Math.ceil(FIRST / n)) : heights.indexOf(Math.min.apply(null, heights));
+        cols[c].appendChild(frame);
+        heights[c] += img.getAttribute('height') / img.getAttribute('width') + 0.04;
+      });
+      gallery.classList.add('cols');
+      gallery.replaceChildren.apply(gallery, cols);
+    }
+    layout();
+    window.addEventListener('resize', layout);
+  })();
 
   var io = new IntersectionObserver(function(entries) {
     entries.forEach(function(en) {
