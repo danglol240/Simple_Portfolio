@@ -658,7 +658,7 @@
   <div class="contact-grid">
     <div class="contact-left reveal">
       <h2>Let's make something <em>honest</em>.</h2>
-      <p>Editorial, brand, wedding, or personal commission — I shoot anywhere in Việt Nam and travel for the right project. Tell me what you're working on.</p>
+      <p>Every photo here was made for the love of art and the joy of it. If one speaks to you, or there's something you'd like to share with me, get in touch.</p>
       <div class="contact-channels">
         <a class="channel" href="mailto:giangnam.work99@gmail.com">
           <span class="label">Email</span>
@@ -693,10 +693,6 @@
         <input id="f-email" name="email" type="email" required autocomplete="email" />
       </div>
       <div class="field">
-        <label for="f-subject">Project type</label>
-        <input id="f-subject" name="subject" type="text" placeholder="Editorial · Brand · Personal · Other" />
-      </div>
-      <div class="field">
         <label for="f-msg">Tell me about it</label>
         <textarea id="f-msg" name="message" required></textarea>
       </div>
@@ -717,10 +713,9 @@
     e.preventDefault();
     var name = document.getElementById('f-name').value.trim();
     var email = document.getElementById('f-email').value.trim();
-    var subject = document.getElementById('f-subject').value.trim() || 'Project inquiry';
     var msg = document.getElementById('f-msg').value.trim();
     var body = 'Hi Giang Nam,\n\n' + msg + '\n\n— ' + name + '\n' + email;
-    var mailto = 'mailto:giangnam.work99@gmail.com?subject=' + encodeURIComponent('[Inquiry] ' + subject) + '&body=' + encodeURIComponent(body);
+    var mailto = 'mailto:giangnam.work99@gmail.com?subject=' + encodeURIComponent('[Inquiry] ' + name) + '&body=' + encodeURIComponent(body);
     document.getElementById('formSuccess').classList.add('show');
     window.location.href = mailto;
   }
